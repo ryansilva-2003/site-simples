@@ -1,0 +1,26 @@
+# Pastas do sistema Windows
+AppData/
+Thumbs.db
+Desktop.ini
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Pastas de build
+/bin/
+/target/
+/out/
+
+# IDEs
+*.idea/
+*.vscode/
+*.classpath
+*.project
+*.settings/
+
+# Pacotes do Maven/Gradle
+*.jar
+*.war
+*.ear
